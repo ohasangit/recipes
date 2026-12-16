@@ -174,7 +174,7 @@
     (amount: "10 cloves", name: "garlic (whole, chopped or minced)"),
     (amount: "2 tbsp", name: "ginger (minced)"),
     (amount: "1.65 lb", name: "mutton (bone in)"),
-    (amount: "4 tsp", name: "salt (or to taste)"),
+    (amount: "1.5 tbsp", name: "salt (or to taste)"),
     (amount: "3 cups", name: "white basmati rice (washed and soaked for 30 mins)"),
     (amount: "4 cups/1l", name: "water (see notes for serving size adjustments)"),
   ),
